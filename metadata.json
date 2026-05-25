@@ -1,0 +1,6 @@
+{
+  "name": "هاني لخدمات تفصيل دواليب وغرف الملابس",
+  "description": "أفضل خدمات تفصيل وتصميم دواليب الملابس وغرف النوم والملابس في الرياض بأعلى جودة واحترافية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
